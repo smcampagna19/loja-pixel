@@ -1,0 +1,195 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f6;
+    color: #0f0f14;
+}
+
+nav {
+    background-color: #0f0f14;
+    padding: 18px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    color: #ffffff;
+    margin: 0;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+.menu a:hover {
+    color: #b78cff;
+    transform: scale(1.08);
+}
+
+.banner {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 35px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.banner-texto {
+    max-width: 560px;
+}
+
+.banner h1,
+.pagina h1,
+.sobre h1,
+.contato h1 {
+    color: #2d174d;
+}
+
+.botao,
+.comprar {
+    display: inline-block;
+    background-color: #6c3ccf;
+    color: #ffffff;
+    padding: 11px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+.botao:hover,
+.comprar:hover {
+    background-color: #2d174d;
+    transform: translateY(-4px);
+}
+
+.produtos,
+.pagina,
+.sobre,
+.contato {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 0 25px;
+}
+
+.produtos h2 {
+    text-align: center;
+    color: #2d174d;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 240px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.14);
+    transition: 0.5s;
+}
+
+.card img {
+    width: 100%;
+    height: 135px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #2d174d;
+    margin-bottom: 4px;
+    padding: 0 10px;
+}
+
+.card p {
+    padding: 0 14px;
+    font-size: 15px;
+}
+
+.card strong {
+    color: #6c3ccf;
+    margin-bottom: 12px;
+}
+
+.comprar {
+    margin-bottom: 16px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.22);
+}
+
+.sobre,
+.contato {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+footer {
+    background-color: #0f0f14;
+    color: #ffffff;
+    padding: 20px;
+    margin-top: 45px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media(max-width:768px) {
+    nav,
+    .banner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .menu {
+        justify-content: flex-start;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+}
